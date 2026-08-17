@@ -7,6 +7,11 @@
     "icon": "./assets/icon.png",
     "scheme": "vestapp",
     "userInterfaceStyle": "automatic",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.vestapp.crm"
@@ -27,7 +32,30 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/favicon.png",
+      "name": "VestApp CRM",
+      "shortName": "VestApp",
+      "description": "CRM Comercial Inmobiliario y WhatsApp Gateway",
+      "backgroundColor": "#020617",
+      "themeColor": "#7c3aed",
+      "display": "standalone",
+      "orientation": "portrait",
+      "startUrl": "/",
+      "scope": "/",
+      "pwa": {
+        "name": "VestApp CRM",
+        "shortName": "VestApp",
+        "description": "CRM Comercial Inmobiliario y WhatsApp Gateway",
+        "themeColor": "#7c3aed",
+        "backgroundColor": "#020617",
+        "display": "standalone",
+        "orientation": "portrait",
+        "startUrl": "/",
+        "scope": "/",
+        "icon": "./assets/icon.png"
+      }
     },
     "plugins": [
       "expo-router",
